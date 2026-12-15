@@ -1,22 +1,22 @@
 # Steal the Seconds · Gizlilik politikası / Privacy policy
 
-## iPhone · Türkçe · 14 Aralık 2026
+## iPhone · Türkçe · 15 Aralık 2026
 
 Boran Özer tarafından yayınlanan ZYNK’te botlara karşı oynamak için hesap gerekmez. İlerleme, oyun tercihleri ve günlük ödüller cihazda tutulur. Yerel ilerlemeyi ayarlardan silebilirsiniz. iPhone sürümü bot maçlarını web oyununun Supabase veritabanına göndermez.
 
-**Satın alma.** Apple ödemeyi işler. RevenueCat, Plus erişimini doğrulamak ve geri yüklemek için uygulamaya özgü kullanıcı kimliğini, satın alma geçmişini, işlem ve cihaz bilgilerini işleyebilir. Uygulamayı silmek mağaza işlem kayıtlarını silmez.
+**Satın alma.** iOS 1.0 sürümünde uygulama içi satın alma yoktur. Oyun satın alma geçmişi toplamaz.
 
 **Ödüllü reklamlar.** Video izlemek isteğe bağlıdır. Google AdMob ve izin hizmetleri reklam sunumu, ölçüm ve sahtekârlığı önlemek için IP adresi ve bundan türetilen yaklaşık konum, cihaz tanımlayıcıları, reklam etkileşimleri ve tanılama verilerini işleyebilir. Oyun kişiselleştirilmemiş reklam ister. Kullanılabildiği yerlerde reklam tercihlerini mağazadaki gizlilik ayarlarından değiştirebilirsiniz.
 
-## iPhone · English · 14 December 2026
+## iPhone · English · 15 December 2026
 
 ZYNK is published by Boran Özer. No sign-in is needed for bot matches. Progress, preferences and daily rewards are stored on the device. You can erase local progress in Settings. The iPhone app does not send bot results to the web game's Supabase database.
 
-**Purchases.** Apple processes payments. RevenueCat may process an app-specific user ID, purchase history, transaction and device information to verify and restore Plus. Removing the app does not erase store transaction records.
+**Purchases.** The iOS 1.0 release offers no in-app purchases and does not collect purchase history.
 
 **Rewarded ads.** Watching videos is optional. Google AdMob and consent services may process IP addresses and approximate location derived from them, device identifiers, ad interactions and diagnostics for ad delivery, measurement and fraud prevention. The app requests non-personalized ads. Where available, manage consent in the in-game store's ad privacy options.
 
-[Apple](https://www.apple.com/legal/privacy/) · [Google](https://policies.google.com/privacy) · [RevenueCat](https://www.revenuecat.com/privacy/)
+[Apple](https://www.apple.com/legal/privacy/) · [Google](https://policies.google.com/privacy)
 
 Veri saklama süreleri sağlayıcıya göre değişir. Destek ve veri talepleri için yalnızca konuyu yazın. Özel bilgi paylaşmayın. / Retention varies by provider. For support and data requests, post only the topic. Do not post personal details. [Destek / Support](https://github.com/boranozer/steal-the-seconds-privacy/issues/new)
 
